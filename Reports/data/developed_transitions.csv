@@ -1,0 +1,66 @@
+zone,direction,other_class,acres
+Zone 1,became developed,Barren Land,14.9
+Zone 1,became developed,Cultivated Crops,286.89
+Zone 1,became developed,Deciduous Forest,4.45
+Zone 1,became developed,Emergent Herbaceous Wetlands,7.34
+Zone 1,became developed,Evergreen Forest,40.92
+Zone 1,became developed,Grassland/Herbaceous,845.1
+Zone 1,became developed,Mixed Forest,24.24
+Zone 1,became developed,Open Water,2.89
+Zone 1,became developed,Pasture/Hay,1.11
+Zone 1,became developed,Shrub/Scrub,288.22
+Zone 1,became developed,Woody Wetlands,4.45
+Zone 2,became developed,Barren Land,1.11
+Zone 2,became developed,Deciduous Forest,1.11
+Zone 2,became developed,Emergent Herbaceous Wetlands,0.67
+Zone 2,became developed,Evergreen Forest,6.0
+Zone 2,became developed,Grassland/Herbaceous,20.68
+Zone 2,became developed,Mixed Forest,5.56
+Zone 2,became developed,Open Water,6.23
+Zone 2,became developed,Pasture/Hay,0.22
+Zone 2,became developed,Shrub/Scrub,137.44
+Zone 2,became developed,Woody Wetlands,0.22
+Zone 3,became developed,Barren Land,3.11
+Zone 3,became developed,Cultivated Crops,596.91
+Zone 3,became developed,Deciduous Forest,1.78
+Zone 3,became developed,Emergent Herbaceous Wetlands,0.22
+Zone 3,became developed,Evergreen Forest,238.63
+Zone 3,became developed,Grassland/Herbaceous,203.71
+Zone 3,became developed,Mixed Forest,28.69
+Zone 3,became developed,Open Water,0.89
+Zone 3,became developed,Pasture/Hay,55.82
+Zone 3,became developed,Shrub/Scrub,289.56
+Zone 3,became developed,Woody Wetlands,2.22
+Zone 4,became developed,Cultivated Crops,0.22
+Zone 4,became developed,Evergreen Forest,17.57
+Zone 4,became developed,Grassland/Herbaceous,36.92
+Zone 4,became developed,Pasture/Hay,0.22
+Zone 4,became developed,Shrub/Scrub,54.93
+Zone 1,left developed,Barren Land,2.0
+Zone 1,left developed,Cultivated Crops,108.53
+Zone 1,left developed,Deciduous Forest,0.22
+Zone 1,left developed,Emergent Herbaceous Wetlands,0.67
+Zone 1,left developed,Evergreen Forest,38.47
+Zone 1,left developed,Grassland/Herbaceous,222.62
+Zone 1,left developed,Mixed Forest,0.89
+Zone 1,left developed,Open Water,4.23
+Zone 1,left developed,Shrub/Scrub,173.02
+Zone 2,left developed,Barren Land,0.22
+Zone 2,left developed,Deciduous Forest,0.22
+Zone 2,left developed,Evergreen Forest,3.78
+Zone 2,left developed,Grassland/Herbaceous,71.17
+Zone 2,left developed,Open Water,13.57
+Zone 2,left developed,Shrub/Scrub,110.53
+Zone 2,left developed,Woody Wetlands,0.22
+Zone 3,left developed,Barren Land,3.56
+Zone 3,left developed,Cultivated Crops,126.32
+Zone 3,left developed,Evergreen Forest,37.14
+Zone 3,left developed,Grassland/Herbaceous,163.24
+Zone 3,left developed,Mixed Forest,0.44
+Zone 3,left developed,Open Water,2.45
+Zone 3,left developed,Pasture/Hay,2.89
+Zone 3,left developed,Shrub/Scrub,100.52
+Zone 4,left developed,Cultivated Crops,0.22
+Zone 4,left developed,Evergreen Forest,2.45
+Zone 4,left developed,Grassland/Herbaceous,50.04
+Zone 4,left developed,Shrub/Scrub,13.34
